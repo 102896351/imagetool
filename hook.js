@@ -29,7 +29,7 @@ if (location.href.includes("/imagetool/webp2jpg-online")) {
   fix_split();
   setDownloadToast()
   fix_watermark();
-  addOtherUrl_all()
+  // addOtherUrl_all() disabled: sibling-site promo breaks layout on Pages mirror
 }
 // window.asscdn = "https://imagestool.b-cdn.net";
 // window.asscdn = "https://images-tool-com-site.vercel.app";
@@ -42,7 +42,7 @@ if (location.href.includes("/imagetool/webp2jpg-online")) {
 setTimeout(() => {
   let userViewCountValue = 'userViewCount'
   userViewCountFn(userViewCountValue)
-  reward();
+  // reward() disabled: donation panel breaks layout on Pages mirror
   if (IS_zh_CN) {
 
   }

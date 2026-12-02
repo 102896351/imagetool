@@ -560,20 +560,7 @@ let r;
         loadingPage_creatScript(appJsUrl, 'appJs')
     }
         function testCdn(url = 'https://test.imagestool.com/v1/js/gif.js') {
-        return new Promise((resolve, reject) => {
-            let set = setTimeout(() => {
-                resolve('')
-            }, 500);
-            fetch(url, {
-                method: 'HEAD'
-            }).then(d => d.blob()).then(d => {
-                clearTimeout(set)
-                resolve('https://test.imagestool.com/v1')
-            }).catch(e => {
-                clearTimeout(set)
-                resolve('')
-            })
-        })
+        return Promise.resolve('') // Pages mirror: skip cross-origin CDN probe
     }
 async function loadingPage_fetch() {
     if (location && location.href && location.href.includes('zh_CN') && ![1,5,8,11,16].includes(new Date().getDate())) {
